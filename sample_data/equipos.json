@@ -1,0 +1,20 @@
+[
+  {
+    "nombre": "Atl\u00e9tico Example",
+    "pais": "Colombia",
+    "fundado": 1945,
+    "estadio": "Estadio Example A",
+    "director_tecnico": "Carlos G\u00f3mez",
+    "titulos": 10,
+    "crestUrl": ""
+  },
+  {
+    "nombre": "Deportivo Demo",
+    "pais": "Argentina",
+    "fundado": 1902,
+    "estadio": "Estadio Demo",
+    "director_tecnico": "Mar\u00eda L\u00f3pez",
+    "titulos": 7,
+    "crestUrl": ""
+  }
+]
